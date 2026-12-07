@@ -1,0 +1,1 @@
+MapReduce divide un trabajo en tareas map y tareas reduce que se ejecutan en paralelo sobre un clúster de máquinas comunes.

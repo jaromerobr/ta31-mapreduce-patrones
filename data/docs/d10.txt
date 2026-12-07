@@ -1,0 +1,1 @@
+Un motor de búsqueda responde consultas booleanas intersectando las listas de postings de cada término de la consulta.

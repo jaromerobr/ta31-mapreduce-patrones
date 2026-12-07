@@ -1,0 +1,1 @@
+Un índice invertido asocia cada término con la lista de documentos donde aparece; esa lista se llama lista de postings.

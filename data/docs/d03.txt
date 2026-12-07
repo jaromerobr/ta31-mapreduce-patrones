@@ -1,0 +1,1 @@
+Spark mantiene los datos en memoria mediante RDD y reconstruye particiones perdidas usando el linaje de transformaciones.

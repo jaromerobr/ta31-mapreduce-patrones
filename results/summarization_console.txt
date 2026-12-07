@@ -1,0 +1,22 @@
+========================================================================
+PATRÓN NUMERICAL SUMMARIZATION — media y desviación típica por estación
+========================================================================
+Ejemplo mínimo: media de medias = 30.00 | media real = 25.00 | vector (n,S,Q) fusionado = (4, 100, 3000) -> media 25.00
+
+Registros: 61,200 | splits (archivos mensuales): [3600, 14400, 43200]
+
+Estación          n  media real    (n,S,Q)  (n,mu,M2)  media de medias    sesgo   σ real  σ (n,S,Q)
+UIDE         12,240     17.2924    17.2924    17.2924          16.3388  -0.9536   3.1882     3.1882
+Centro       12,240     17.9834    17.9834    17.9834          17.0073  -0.9761   3.1909     3.1909
+Norte        12,240     16.8868    16.8868    16.8868          15.9159  -0.9709   3.1741     3.1741
+Sur          12,240     17.6831    17.6831    17.6831          16.7264  -0.9567   3.1964     3.1964
+Vilcabamba   12,240     22.1779    22.1779    22.1779          21.2174  -0.9605   3.1944     3.1944
+
+Tráfico en la barrera de shuffle:
+  sin Combiner       map_out= 61,200  shuffle= 61,200  spill= 1,591,700 bytes
+  Combiner (n,S,Q)   map_out= 61,200  shuffle=     15  spill=       600 bytes
+
+Prueba de propiedad (300 particiones y árboles de fusión aleatorios, n=12,240):
+  (n,S,Q) correcto en 300/300 | (n,mu,M2) correcto en 300/300 | media de medias sesgada en 300/300 (peor error 1.1890 °C)
+
+OK: todas las aserciones pasaron.

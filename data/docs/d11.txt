@@ -1,0 +1,1 @@
+Los datos de sensores de temperatura se resumen por estación calculando la media y la desviación típica con MapReduce.

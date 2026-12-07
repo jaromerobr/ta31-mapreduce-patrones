@@ -1,0 +1,1 @@
+En Loja la Universidad Internacional del Ecuador ofrece prácticas de Big Data con Hadoop, Spark y Python.

@@ -1,0 +1,23 @@
+========================================================================
+PATRÓN INVERTED INDEX — motor de búsqueda sobre data/docs
+========================================================================
+Documentos: 12 | tokens útiles: 138 | vocabulario: 114 términos
+Pares (término, posting) emitidos por Map: 134 | registros en shuffle: 134 | spill: 3,170 bytes
+
+Términos con mayor frecuencia documental (df):
+  datos        df=5   cf=6   postings=['d03:1', 'd05:1', 'd09:1', 'd11:1', 'd12:2']
+  reduce       df=3   cf=3   postings=['d01:1', 'd05:1', 'd09:1']
+  spark        df=3   cf=3   postings=['d03:1', 'd07:1', 'd08:1']
+  combiner     df=2   cf=2   postings=['d05:1', 'd06:1']
+  disco        df=2   cf=2   postings=['d02:1', 'd12:1']
+  hadoop       df=2   cf=2   postings=['d02:1', 'd07:1']
+
+Consultas booleanas AND (índice vs búsqueda lineal):
+  'datos memoria': ['d03', 'd12']
+  'shuffle reduce': ['d05', 'd09']
+  'postings término': ['d04', 'd10']
+  'spark linaje': ['d03']
+  'hadoop disco iterativos': ['d02']
+  'loja python': ['d07']
+
+OK: todas las aserciones pasaron.

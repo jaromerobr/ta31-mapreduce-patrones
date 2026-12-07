@@ -1,0 +1,1 @@
+Promediar promedios en el combiner introduce sesgo cuando los splits tienen tamaños distintos; conviene enviar la suma y el conteo.

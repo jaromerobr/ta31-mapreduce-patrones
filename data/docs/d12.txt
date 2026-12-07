@@ -1,0 +1,1 @@
+Guardar en memoria los datos que se reutilizan evita leer de disco en cada iteración y acelera el análisis interactivo de datos.

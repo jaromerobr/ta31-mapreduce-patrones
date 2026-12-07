@@ -1,0 +1,1 @@
+El shuffle es una barrera: ninguna tarea reduce comienza hasta recibir los datos de todas las tareas map.

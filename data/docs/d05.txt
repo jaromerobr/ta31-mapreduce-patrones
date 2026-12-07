@@ -1,0 +1,1 @@
+El combiner reduce el volumen de datos que cruza la red durante el shuffle, pero solo es válido si la operación es asociativa y conmutativa.

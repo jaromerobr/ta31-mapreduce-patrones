@@ -1,0 +1,15 @@
+
+Carga iterativa: 10 consultas (media y σ por estación con x > θ, θ = 10..19 °C)
+ iter  MR disco (s)  RDD cache (s)  DataFrame cache (s)
+    1         0.614          3.150                2.777
+    2         0.671          0.894                0.500
+    3         0.698          0.934                0.502
+    4         0.688          0.821                0.345
+    5         0.761          0.801                0.312
+    6         0.652          0.722                0.374
+    7         0.632          0.644                0.383
+    8         0.518          0.608                0.422
+    9         0.543          0.606                0.263
+   10         0.548          0.634                0.247
+Promedio iteraciones 2..10: MR 0.635 s | RDD 0.741 s (0.9x) | DataFrame 0.372 s (1.7x)
+Total: MR 6.33 s | RDD 9.81 s | DataFrame 6.13 s

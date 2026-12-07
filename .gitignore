@@ -1,0 +1,4 @@
+data/temperaturas.csv
+__pycache__/
+results/spark_stderr.txt
+spark-warehouse/

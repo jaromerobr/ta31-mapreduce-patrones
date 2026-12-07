@@ -1,0 +1,1 @@
+Hadoop guarda los resultados intermedios en disco local y la salida final en HDFS, lo que vuelve lentos los algoritmos iterativos.
